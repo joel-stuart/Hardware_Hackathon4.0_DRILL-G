@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "pcbcupid footprints") (type "KiCad") (uri "C:/Users/Admin/OneDrive/Documents/pcbcupid-hardware-library-main/pcbcupid-hardware-library-main/pcbcupid_footprint.pretty") (options "") (descr ""))
+)
