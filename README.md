@@ -3,8 +3,8 @@
 Real-time drill bit wear, RMS vibration, alignment tilt, and current-monitored relay interlock built on an **ESP32-C3 (Glyph-C3)** with an **MPU-6500/6050 IMU**, **128×64 SSD1306 OLED**, **16-LED WS2812B/NeoPixel ring**, **ACS712-style current sense (`GPIO0`)**, **active-high relay (`GPIO6`)**, and **buzzer (`GPIO7`)**.
 
 ## Demo Video
-- 1–2 min walkthrough: `ADD_YOUR_DEMO_VIDEO_LINK_HERE`
-- Reference format: `https://youtube.com/shorts/IvPzQJtVQR0?si=fV17nOlihtBYGSue`
+- 1–2 min walkthrough: https://youtu.be/xUWvaH7eqvY?si=er8mWbtVRFTLye9U
+
 
 ## Problem Statement & Target Users
 - **Problem:** Crooked drilling, stalls/jams, and worn drill bits snap fasteners, overheat workpieces, and waste time because wear and alignment drift are usually caught only after failure.
